@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="46.680443mm"
+   height="46.680435mm"
+   viewBox="0 0 46.680443 46.680435"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Warstwa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-111.7345,-110.27326)">
+    <circle
+       style="opacity:1;fill:none;stroke:#7ab800;stroke-width:3;stroke-linecap:square;stroke-miterlimit:1.9;stroke-dasharray:none;stroke-dashoffset:1.92756;stroke-opacity:1;paint-order:fill markers stroke"
+       id="path1"
+       cx="135.07472"
+       cy="133.61348"
+       r="21.840221" />
+    <circle
+       style="opacity:1;fill:none;stroke:#7ab800;stroke-width:3;stroke-linecap:square;stroke-miterlimit:1.9;stroke-dasharray:none;stroke-dashoffset:1.92756;stroke-opacity:1;paint-order:fill markers stroke"
+       id="path1-4"
+       cx="135.07472"
+       cy="133.61348"
+       r="12.624294" />
+    <ellipse
+       style="opacity:1;fill:#df5526;fill-opacity:1;stroke:none;stroke-width:2.99999;stroke-linecap:square;stroke-miterlimit:1.9;stroke-dasharray:none;stroke-dashoffset:1.92756;stroke-opacity:1;paint-order:fill markers stroke"
+       id="path2"
+       cx="135.07472"
+       cy="133.61348"
+       rx="2.7858703"
+       ry="2.9153087" />
+  </g>
+</svg>

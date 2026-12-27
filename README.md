@@ -1,9 +1,9 @@
 <img src="./header.svg" width="100%" alt="Łukasz Furmann: turning ideas into apps people use" />
 
 <p align="center">
-  I build <b>apps</b> that run on any device,<br />
-  from everyday apps to ones that connect with <b>microcontrollers</b> and other hardware.<br />
-  I’m also teaching myself <b>electronics</b>, so I can build the hardware side too.
+  I’m a student who builds <b>apps</b> for any device,<br />
+  from everyday tools to apps that connect with <b>microcontrollers</b> and other hardware.<br />
+  I’m also learning <b>electronics</b>, so I can create the hardware behind them too.
 </p>
 
 <img src="./divider.svg" width="100%" alt="" />
@@ -16,8 +16,6 @@
   <img src="https://skillicons.dev/icons?i=c" width="52" height="52" alt="C" title="C" />
   <img src="https://skillicons.dev/icons?i=python" width="52" height="52" alt="Python" title="Python" />
 </p>
-
-<img src="./divider.svg" width="100%" alt="" />
 
 <h2 align="center">🚀 Featured projects</h2>
 
@@ -55,7 +53,6 @@
   </tr>
 </table>
 
-<img src="./divider.svg" width="100%" alt="" />
 
 <h2 align="center">🌱 Currently learning</h2>
 
